@@ -1,0 +1,4 @@
+*.nii.gz
+*.dcm
+.venv/
+__pycache__/
