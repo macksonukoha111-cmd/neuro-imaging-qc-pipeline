@@ -2,3 +2,8 @@
 *.dcm
 .venv/
 __pycache__/
+data/
+outputs/
+*.csv
+/data/
+/src/adhd200.csv.pdf
